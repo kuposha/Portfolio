@@ -1,0 +1,83 @@
+export const translations = {
+  RU: {
+    navAbout: 'Обо мне', navSkills: 'Навыки', navProjects: 'Проекты', navContacts: 'Контакты',
+    eyebrow: 'ПОРТФОЛИО · FRONTEND / DIGITAL CRAFT',
+    heroA: 'Создаю цифровые', heroB: 'пространства', heroC: 'с характером.',
+    heroText: 'Я Марина — начинающий frontend-разработчик. Изучаю технологии, экспериментирую с визуальными решениями и собираю интерфейсы, в которых важна каждая деталь.',
+    viewProjects: 'Смотреть проекты', discuss: 'Обсудить проект', scroll: 'ИССЛЕДОВАТЬ',
+    aboutKicker: '01 / ОБО МНЕ', aboutTitle: 'Любопытство — мой главный инструмент.', aboutGreeting: 'Привет, я Марина.', aboutLead: 'Мне нравится соединять логику кода и выразительность дизайна.',
+    aboutRole: 'Frontend Developer · in progress',
+    aboutText: 'Я учусь на направлении «Информационные системы и программирование» и постепенно развиваюсь во frontend. Мне интересно не просто собрать страницу, а понять, как устроен интерфейс: от структуры и логики до типографики, ритма и маленьких интерактивных деталей. В учебных проектах также работаю с SQL, базами данных и основами backend-разработки. Сейчас превращаю учебные задачи и эксперименты в портфолио реальных работ.',
+    aboutNote: 'Не изображаю эксперта там, где я ещё учусь. Показываю процесс, рост и то, что действительно умею делать.',
+    aboutInterestsTitle: 'НЕМНОГО ВНЕ КОДА',
+    aboutInterests: [
+      { title: 'Итальянский', text: 'Изучаю язык и открываю для себя новую культуру.' },
+      { title: 'Силовые тренировки', text: 'Регулярно занимаюсь уже два года — за силу, дисциплину и ощущение прогресса.' },
+      { title: 'Видеоигры', text: 'Люблю погружаться в игровые миры, исследовать их и проживать разные истории.' },
+      { title: 'Визуальное вдохновение', text: 'Нахожу его в кино, музыке, дизайне и красивых визуальных деталях.' }
+    ],
+    skillsKicker: '02 / ИНСТРУМЕНТЫ И ПРАКТИКА', skillsTitle: 'Моя рабочая база.', skillsText: 'Навыки в развитии: отмечаю то, что уже применяю, и не смешиваю это с тем, что пока изучаю.',
+    active: 'Применяю на практике', basics: 'Базовый уровень', learning: 'Изучаю',
+    projectsKicker: '03 / ИЗБРАННЫЕ РАБОТЫ', projectsTitle: 'От идеи — к интерфейсу.', projectsText: 'Учебные проекты, визуальные исследования и эксперименты. У каждого — своя задача и свой характер.',
+    allProjects: 'Открыть все проекты', formKicker: '04 / СЛЕДУЮЩИЙ ШАГ', formTitle: 'Есть идея? Давайте обсудим.', formText: 'Открыта к интересным задачам, совместным экспериментам и новым знакомствам. Напишите пару слов — начнём с разговора.',
+    name: 'Как к вам обращаться', email: 'Ваш email', message: 'Расскажите о задумке', send: 'Написать мне', formHint: 'После отправки откроется Telegram с подготовленным сообщением.',
+    contactsKicker: 'НА СВЯЗИ', contactsTitle: 'Будем на связи.', footer: 'Личный digital-проект · сделано с любопытством.',
+    backProjects: '← К проектам', details: 'Задача и решение', technologies: 'Технологии', next: 'Следующий проект', previous: 'Предыдущий проект',
+    filterAll: 'Все', sortNewest: 'Сначала новые', sortOldest: 'Сначала старые', noProjects: 'В этой категории пока нет проектов.',
+    notFound: 'Страница не найдена', home: 'На главную', status: 'Статус', year: 'Год'
+  },
+  EN: {
+    navAbout: 'About', navSkills: 'Toolkit', navProjects: 'Projects', navContacts: 'Contact',
+    eyebrow: 'PORTFOLIO · FRONTEND / DIGITAL CRAFT',
+    heroA: 'Building digital', heroB: 'experiences', heroC: 'with character.',
+    heroText: 'I’m Marina, an emerging frontend developer exploring technology, visual ideas and thoughtful interfaces where every detail matters.',
+    viewProjects: 'Explore projects', discuss: 'Let’s talk', scroll: 'SCROLL TO EXPLORE',
+    aboutKicker: '01 / ABOUT', aboutTitle: 'Curiosity is my favourite tool.', aboutGreeting: 'Hi, I’m Marina.', aboutLead: 'I love bringing code logic and expressive design together.',
+    aboutRole: 'Frontend Developer · in progress',
+    aboutText: 'I study Information Systems and Programming and am building my skills in frontend development. I’m interested not only in making a page work, but in understanding the whole interface: its structure, logic, typography, rhythm and small interactive details. In study projects, I also work with SQL, databases and backend fundamentals. I’m turning study projects and experiments into a portfolio of practical work.',
+    aboutNote: 'I don’t pretend to be an expert in areas I’m still learning. I share the process, the progress and the work I can genuinely stand behind.',
+    aboutInterestsTitle: 'A LITTLE BEYOND CODE',
+    aboutInterests: [
+      { title: 'Italian', text: 'Learning the language and discovering a new culture.' },
+      { title: 'Strength training', text: 'I’ve been training regularly for two years — for strength, discipline and progress.' },
+      { title: 'Video games', text: 'I love exploring game worlds and getting immersed in different stories.' },
+      { title: 'Visual inspiration', text: 'I find it in films, music, design and beautiful visual details.' }
+    ],
+    skillsKicker: '02 / TOOLKIT & PRACTICE', skillsTitle: 'My current toolkit.', skillsText: 'Skills in progress: what I already apply, and what I’m still actively learning.',
+    active: 'Applied in projects', basics: 'Foundations', learning: 'Currently learning',
+    projectsKicker: '03 / SELECTED WORK', projectsTitle: 'From idea to interface.', projectsText: 'Study projects, visual explorations and experiments — each with its own purpose and character.',
+    allProjects: 'View all projects', formKicker: '04 / WHAT’S NEXT?', formTitle: 'Have an idea? Let’s talk.', formText: 'Open to interesting challenges, creative experiments and new connections. Send a few words and let’s start a conversation.',
+    name: 'Your name', email: 'Your email', message: 'Tell me about your idea', send: 'Send a message', formHint: 'Telegram will open with a prepared message.',
+    contactsKicker: 'GET IN TOUCH', contactsTitle: 'Let’s connect.', footer: 'A personal digital practice · made with curiosity.',
+    backProjects: '← Back to projects', details: 'Challenge & approach', technologies: 'Technologies', next: 'Next project', previous: 'Previous project',
+    filterAll: 'All', sortNewest: 'Newest first', sortOldest: 'Oldest first', noProjects: 'No projects in this category yet.',
+    notFound: 'Page not found', home: 'Back home', status: 'Status', year: 'Year'
+  },
+  IT: {
+    navAbout: 'Chi sono', navSkills: 'Strumenti', navProjects: 'Progetti', navContacts: 'Contatti',
+    eyebrow: 'PORTFOLIO · FRONTEND / DIGITAL CRAFT',
+    heroA: 'Creo esperienze', heroB: 'digitali', heroC: 'con carattere.',
+    heroText: 'Sono Marina, aspirante frontend developer. Studio nuove tecnologie, sperimento con il design e creo interfacce curate in ogni dettaglio.',
+    viewProjects: 'Scopri i progetti', discuss: 'Parliamone', scroll: 'SCORRI PER ESPLORARE',
+    aboutKicker: '01 / CHI SONO', aboutTitle: 'La curiosità è il mio strumento preferito.', aboutGreeting: 'Ciao, sono Marina.', aboutLead: 'Mi piace unire la logica del codice e l’espressività del design.',
+    aboutRole: 'Frontend Developer · in formazione',
+    aboutText: 'Studio Sistemi Informativi e Programmazione e sto sviluppando le mie competenze frontend. Mi interessa non solo creare una pagina funzionante, ma capire come nasce un’interfaccia: struttura, logica, tipografia, ritmo e piccoli dettagli interattivi. Nei progetti di studio lavoro anche con SQL, database e basi di backend. Trasformo esercizi ed esperimenti in progetti concreti per il mio portfolio.',
+    aboutNote: 'Non mi presento come esperta in ciò che sto ancora imparando: condivido il percorso, i progressi e il lavoro che so davvero realizzare.',
+    aboutInterestsTitle: 'OLTRE IL CODICE',
+    aboutInterests: [
+      { title: 'Italiano', text: 'Studio la lingua e scopro una nuova cultura.' },
+      { title: 'Allenamento di forza', text: 'Mi alleno regolarmente da due anni, puntando su forza, costanza e progressi.' },
+      { title: 'Videogiochi', text: 'Amo esplorare mondi di gioco e immergermi in storie diverse.' },
+      { title: 'Ispirazione visiva', text: 'La trovo nel cinema, nella musica, nel design e nei dettagli visivi.' }
+    ],
+    skillsKicker: '02 / STRUMENTI E PRATICA', skillsTitle: 'La mia base di lavoro.', skillsText: 'Competenze in evoluzione: ciò che applico già e ciò che continuo a studiare.',
+    active: 'Uso nei progetti', basics: 'Conoscenze di base', learning: 'In apprendimento',
+    projectsKicker: '03 / PROGETTI SELEZIONATI', projectsTitle: 'Dall’idea all’interfaccia.', projectsText: 'Progetti di studio, ricerche visive e sperimentazioni: ognuno con il proprio obiettivo e carattere.',
+    allProjects: 'Vedi tutti i progetti', formKicker: '04 / PROSSIMO PASSO', formTitle: 'Hai un’idea? Parliamone.', formText: 'Sono aperta a nuove sfide, esperimenti creativi e collaborazioni. Scrivimi qualche parola e iniziamo a parlarne.',
+    name: 'Il tuo nome', email: 'La tua email', message: 'Raccontami la tua idea', send: 'Scrivimi', formHint: 'Si aprirà Telegram con un messaggio già preparato.',
+    contactsKicker: 'CONTATTI', contactsTitle: 'Restiamo in contatto.', footer: 'Un progetto digitale personale · creato con curiosità.',
+    backProjects: '← Torna ai progetti', details: 'Obiettivo e approccio', technologies: 'Tecnologie', next: 'Progetto successivo', previous: 'Progetto precedente',
+    filterAll: 'Tutti', sortNewest: 'Prima i più recenti', sortOldest: 'Prima i più vecchi', noProjects: 'Non ci sono ancora progetti in questa categoria.',
+    notFound: 'Pagina non trovata', home: 'Torna alla home', status: 'Stato', year: 'Anno'
+  }
+};
