@@ -15,6 +15,7 @@ export default function ProjectCard({ project }) {
           <div className="afterglow-shape"><i></i><b></b><span>AFTER<br/>GLOW</span></div>}
       </div>
       <div className="art-bottomline"><span>KUPOSHA®</span><span>MMXXVI</span></div>
+      <div className="project-art-reveal"><span>{project.category} / {project.type}</span><strong>{project.title}</strong><small>VIEW PROJECT <ArrowUpRight size={14}/></small></div>
       <span className="card-arrow"><ArrowUpRight size={20}/></span>
     </div>
     <div className="project-info">

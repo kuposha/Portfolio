@@ -1,5 +1,5 @@
 import React, { useEffect, useState } from 'react';
-import { Link, NavLink, useLocation } from 'react-router-dom';
+import { Link, NavLink, useLocation, useNavigate } from 'react-router-dom';
 import { ArrowUpRight, Menu, X } from 'lucide-react';
 
 export default function Layout({ lang, setLang, t, children }) {
@@ -7,13 +7,65 @@ export default function Layout({ lang, setLang, t, children }) {
   const location = useLocation();
 
   useEffect(() => {
-    if (!location.hash) return;
-    const targetId = decodeURIComponent(location.hash.slice(1));
-    const frame = window.requestAnimationFrame(() => {
-      document.getElementById(targetId)?.scrollIntoView({ behavior: 'smooth', block: 'start' });
+    const root = document.querySelector('main');
+    if (!root) return;
+    root.classList.remove('page-transition-in');
+    void root.offsetWidth;
+    root.classList.add('page-transition-in');
+    const revealItems = root.querySelectorAll('.section-kicker, .section-heading-row, .about-photo-art, .about-copy, .skill-card, .project-card, .contact-copy, .contact-form-wrap, .catalog-title-row, .catalog-grid > a, .detail-head, .detail-art-wrap, .detail-columns, .detail-pagination');
+    if (!('IntersectionObserver' in window)) return;
+    revealItems.forEach((item) => item.classList.add('reveal-ready'));
+    const observer = new IntersectionObserver((entries) => {
+      entries.forEach((entry) => {
+        if (entry.isIntersecting) {
+          entry.target.classList.add('is-visible');
+          observer.unobserve(entry.target);
+        }
+      });
+    }, { threshold: 0.12, rootMargin: '0px 0px -35px 0px' });
+    revealItems.forEach((item) => observer.observe(item));
+    return () => observer.disconnect();
+  }, [location.pathname, location.key]);
+
+  const navigate = useNavigate();
+
+  const scrollToSection = (id) => {
+    const target = document.getElementById(id);
+    if (!target) return;
+    const anchor = target.querySelector('.section-kicker') || target;
+    const headerHeight = window.innerWidth <= 700 ? 72 : window.innerWidth <= 1000 ? 80 : 88;
+    const top = anchor.getBoundingClientRect().top + window.scrollY - headerHeight - 18;
+    document.documentElement.style.scrollBehavior = 'auto';
+    window.scrollTo({ top: Math.max(0, top), behavior: 'auto' });
+    requestAnimationFrame(() => { document.documentElement.style.scrollBehavior = ''; });
+  };
+
+  const handleSectionNavigation = (event, id) => {
+    event.preventDefault();
+    closeMenu();
+    if (location.pathname !== '/') {
+      navigate('/', { state: { scrollTo: id }, hash: `#${id}` });
+      return;
+    }
+    if (location.hash !== `#${id}`) {
+      navigate({ pathname: '/', hash: `#${id}` });
+      requestAnimationFrame(() => requestAnimationFrame(() => scrollToSection(id)));
+      return;
+    }
+    scrollToSection(id);
+  };
+
+  useEffect(() => {
+    const id = location.state?.scrollTo;
+    if (location.pathname !== '/' || !id) return;
+    const firstFrame = requestAnimationFrame(() => {
+      requestAnimationFrame(() => {
+        scrollToSection(id);
+        navigate({ pathname: '/', hash: `#${id}` }, { replace: true, state: null });
+      });
     });
-    return () => window.cancelAnimationFrame(frame);
-  }, [location.pathname, location.hash, location.key]);
+    return () => cancelAnimationFrame(firstFrame);
+  }, [location.pathname, location.key]);
 
   const nav = [
     ['/#about', t.navAbout],
@@ -28,7 +80,7 @@ export default function Layout({ lang, setLang, t, children }) {
     <>
       <header className="site-header">
         <Link className="brand" to="/" aria-label="kuposha home" onClick={closeMenu}>
-          <span className="brand-mark">☾</span>
+          <span className="brand-mark" aria-hidden="true">&#9790;</span>
           <span className="brand-word">kuposha</span>
         </Link>
 
@@ -37,7 +89,7 @@ export default function Layout({ lang, setLang, t, children }) {
             href === '/projects' ? (
               <NavLink key={href} to={href} onClick={closeMenu}>{label}</NavLink>
             ) : (
-              <Link key={href} to={href} onClick={closeMenu}>{label}</Link>
+              <Link key={href} to={href} onClick={(event) => handleSectionNavigation(event, href.slice(2))}>{label}</Link>
             )
           )}
         </nav>
@@ -71,11 +123,11 @@ export default function Layout({ lang, setLang, t, children }) {
 
       <footer className="site-footer">
         <Link className="brand footer-brand" to="/" aria-label="kuposha home">
-          <span className="brand-mark">☾</span>
+          <span className="brand-mark" aria-hidden="true">&#9790;</span>
           <span className="brand-word">kuposha</span>
         </Link>
         <span>{t.footer}</span>
-        <span className="footer-year">© 2026</span>
+        <span className="footer-year">В© 2026</span>
       </footer>
 
       <Link className="mobile-sticky" to="/#contacts">
