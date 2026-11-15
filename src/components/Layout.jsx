@@ -1,4 +1,4 @@
-import React, { useEffect, useState } from 'react';
+import { useEffect, useState } from 'react';
 import { Link, NavLink, useLocation, useNavigate } from 'react-router-dom';
 import { ArrowUpRight, Menu, X } from 'lucide-react';
 
@@ -103,7 +103,7 @@ export default function Layout({ lang, setLang, t, children }) {
             ))}
           </div>
 
-          <Link className="header-cta" to="/#contacts">
+          <Link className="header-cta" to="/#contacts" onClick={(event) => handleSectionNavigation(event, "contacts")}>
             {t.discuss}<ArrowUpRight size={14} />
           </Link>
 
@@ -127,10 +127,10 @@ export default function Layout({ lang, setLang, t, children }) {
           <span className="brand-word">kuposha</span>
         </Link>
         <span>{t.footer}</span>
-        <span className="footer-year">В© 2026</span>
+        <span className="footer-year">2026</span>
       </footer>
 
-      <Link className="mobile-sticky" to="/#contacts">
+      <Link className="mobile-sticky" to="/#contacts" onClick={(event) => handleSectionNavigation(event, "contacts")}>
         {t.discuss}<ArrowUpRight size={16} />
       </Link>
     </>

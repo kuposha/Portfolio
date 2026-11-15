@@ -1,7 +1,7 @@
 export const translations = {
   RU: {
     navAbout: 'Обо мне', navSkills: 'Навыки', navProjects: 'Проекты', navContacts: 'Контакты',
-    eyebrow: 'ПОРТФОЛИО · FRONTEND / DIGITAL CRAFT',
+    eyebrow: 'ПОРТФОЛИО · FRONTEND',
     heroA: 'Создаю цифровые', heroB: 'пространства', heroC: 'с характером',
     heroText: 'Я Марина, начинающий frontend-разработчик. Учусь создавать сайты и интерфейсы, пробую разные визуальные решения и постепенно нахожу свой стиль.',
     viewProjects: 'Посмотреть проекты', discuss: 'Связаться со мной', scroll: 'ЛИСТАЙТЕ ВНИЗ',
@@ -18,18 +18,18 @@ export const translations = {
     ],
     skillsKicker: '02 / НАВЫКИ И ИНСТРУМЕНТЫ', skillsTitle: 'С чем я работаю', skillsText: 'Некоторые инструменты уже использую в проектах, другие пока изучаю. Здесь честно отмечен мой текущий уровень.',
     skillDescriptions: ['Семантическая HTML-разметка, стили и структура страниц','Основы JavaScript, логика и интерактивность','Типы данных и более надёжная работа с кодом','Компоненты, состояние и структура приложения','Адаптация страниц под разные размеры экранов','Контроль версий и работа с репозиториями GitHub','Прототипы интерфейсов и визуальные решения','Запросы к базам данных, их структура и SQLite','Среда JavaScript для запуска серверных инструментов'], active: 'Использую в проектах', basics: 'Знаю основы', learning: 'Сейчас изучаю',
-    projectsKicker: '03 / МОИ РАБОТЫ', projectsTitle: 'Идеи становятся проектами', projectsText: 'Здесь — учебные работы и личные эксперименты. Одни уже готовы, другие ещё постепенно складываются.',
+    projectsKicker: '03 / МОИ РАБОТЫ', projectsTitle: 'Идеи становятся проектами', projectsText: 'Здесь собраны сайты и небольшие эксперименты, над которыми я работаю. Пробую новые идеи, учусь на практике и постепенно становлюсь лучше в том, что делаю.',
     allProjects: 'Все проекты', formKicker: '04 / КОНТАКТЫ', formTitle: 'Есть идея?', formTitleSecond: 'Давайте реализуем!', formText: 'Буду рада интересным задачам, совместным проектам и новым знакомствам. Расскажите, что задумали, — начнём с простого разговора.',
     name: 'Как к вам обращаться', email: 'Ваш email', message: 'Расскажите о своей идее', send: 'Отправить сообщение', formHint: 'Откроется Telegram с уже подготовленным сообщением.',
     contactsKicker: 'МОИ КОНТАКТЫ', contactsTitle: 'Будем на связи', footer: 'Личное портфолио · сделано с интересом к своему делу',
-    backProjects: '← Назад к проектам', details: 'О проекте', technologies: 'Технологии', next: 'Следующий проект', previous: 'Предыдущий проект',
+    backProjects: '← Назад к проектам', return: 'Вернуться', details: 'О проекте', technologies: 'Технологии', next: 'Следующий проект', previous: 'Предыдущий проект',
     filterAll: 'Все', sortNewest: 'Сначала новые', sortOldest: 'Сначала старые', noProjects: 'В этой категории пока нет проектов.',
     notFound: 'Страница не найдена', home: 'На главную', status: 'Статус', year: 'Год',
     introLabel: 'НЕМНОГО ОБО МНЕ', contactOverline: 'БУДЕМ НА СВЯЗИ', catalogTitle: 'Мои проекты', catalogIntro: 'Проекты, идеи и эксперименты, над которыми я работаю.'
   },
   EN: {
     navAbout: 'About', navSkills: 'Skills', navProjects: 'Projects', navContacts: 'Contact',
-    eyebrow: 'PORTFOLIO · FRONTEND / DIGITAL CRAFT',
+    eyebrow: 'PORTFOLIO · FRONTEND',
     heroA: 'Building digital', heroB: 'experiences', heroC: 'with character',
     heroText: 'I’m Marina, an aspiring frontend developer. I’m learning to build websites and interfaces, exploring visual ideas and gradually finding my own style.',
     viewProjects: 'View my work', discuss: 'Get in touch', scroll: 'SCROLL TO EXPLORE',
@@ -50,14 +50,14 @@ export const translations = {
     allProjects: 'All projects', formKicker: '04 / CONTACT', formTitle: 'Have an idea?', formTitleSecond: 'Let’s make it happen!', formText: 'I’m always glad to hear about interesting projects, collaborations and new connections. Tell me what you have in mind and we can take it from there.',
     name: 'Your name', email: 'Your email', message: 'Tell me about your idea', send: 'Send a message', formHint: 'Telegram will open with a message ready to send.',
     contactsKicker: 'FIND ME HERE', contactsTitle: 'Let’s keep in touch', footer: 'A personal portfolio · made with curiosity and care',
-    backProjects: '← Back to projects', details: 'About the project', technologies: 'Technologies', next: 'Next project', previous: 'Previous project',
+    backProjects: '← Back to projects', return: 'Go back', details: 'About the project', technologies: 'Technologies', next: 'Next project', previous: 'Previous project',
     filterAll: 'All', sortNewest: 'Newest first', sortOldest: 'Oldest first', noProjects: 'No projects in this category yet.',
     notFound: 'Page not found', home: 'Back home', status: 'Status', year: 'Year',
     introLabel: 'A LITTLE ABOUT ME', contactOverline: 'LET’S CONNECT', catalogTitle: 'My projects', catalogIntro: 'Projects, ideas and experiments I’ve been working on.'
   },
   IT: {
     navAbout: 'Chi sono', navSkills: 'Competenze', navProjects: 'Progetti', navContacts: 'Contatti',
-    eyebrow: 'PORTFOLIO · FRONTEND / DIGITAL CRAFT',
+    eyebrow: 'PORTFOLIO · FRONTEND',
     heroA: 'Creo esperienze', heroB: 'digitali', heroC: 'con carattere',
     heroText: 'Sono Marina, sto iniziando il mio percorso nello sviluppo frontend. Imparo a creare siti e interfacce, sperimento con il design e cerco il mio stile.',
     viewProjects: 'Scopri i progetti', discuss: 'Contattami', scroll: 'SCORRI PER ESPLORARE',
@@ -78,7 +78,7 @@ export const translations = {
     allProjects: 'Tutti i progetti', formKicker: '04 / CONTATTI', formTitle: 'Hai un’idea?', formTitleSecond: 'Realizziamola!', formText: 'Mi fa piacere conoscere nuovi progetti, collaborazioni e persone. Raccontami cosa hai in mente e possiamo iniziare da lì.',
     name: 'Il tuo nome', email: 'La tua email', message: 'Raccontami la tua idea', send: 'Invia un messaggio', formHint: 'Si aprirà Telegram con un messaggio già pronto da inviare.',
     contactsKicker: 'DOVE TROVARMI', contactsTitle: 'Restiamo in contatto', footer: 'Un portfolio personale · creato con curiosità e cura',
-    backProjects: '← Torna ai progetti', details: 'Il progetto', technologies: 'Tecnologie', next: 'Progetto successivo', previous: 'Progetto precedente',
+    backProjects: '← Torna ai progetti', return: 'Torna indietro', details: 'Il progetto', technologies: 'Tecnologie', next: 'Progetto successivo', previous: 'Progetto precedente',
     filterAll: 'Tutti', sortNewest: 'Prima i più recenti', sortOldest: 'Prima i più vecchi', noProjects: 'Non ci sono ancora progetti in questa categoria.',
     notFound: 'Pagina non trovata', home: 'Torna alla home', status: 'Stato', year: 'Anno',
     introLabel: 'QUALCOSA SU DI ME', contactOverline: 'RESTIAMO IN CONTATTO', catalogTitle: 'I miei progetti', catalogIntro: 'Progetti, idee e sperimentazioni a cui sto lavorando.'

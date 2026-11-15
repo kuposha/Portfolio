@@ -1,4 +1,4 @@
-import React, { useState } from 'react';
+import { useState } from 'react';
 import { ArrowUpRight } from 'lucide-react';
 import { Link } from 'react-router-dom';
 import ProjectCard from '../components/ProjectCard.jsx';
@@ -11,10 +11,10 @@ export default function Projects({ t }) {
   const translated = { 'Все': t.filterAll, Frontend: 'Frontend', React: 'React', JavaScript: 'JavaScript', 'UI/UX': 'UI/UX' };
   const filtered = projects.filter(p => filter === 'Все' || p.category === filter).sort((a,b) => sort === 'newest' ? b.number.localeCompare(a.number) : a.number.localeCompare(b.number));
   return <section className="catalog-section section-shell section-pad">
-    <div className="catalog-topline"><div className="section-kicker">PORTFOLIO / ARCHIVE</div><Link className="catalog-home-link" to="/"><span>←</span>{t.home}</Link></div><div className="catalog-title-row"><div><p className="overline">ALL MY WORK · 2026</p><h1>{t.catalogTitle}</h1><p className="section-intro">{t.catalogIntro}</p></div><span className="catalog-count">0{projects.length}<br/><small>PROJECTS</small></span></div>
+    <div className="catalog-topline"><div className="section-kicker">PORTFOLIO / ARCHIVE</div><Link className="catalog-return-link" to={{ pathname: "/", hash: "#projects" }} state={{ scrollTo: "projects" }}>{t.return}<ArrowUpRight size={16}/></Link></div><div className="catalog-title-row"><div><h1>{t.catalogTitle}</h1><p className="section-intro">{t.catalogIntro}</p></div><span className="catalog-count">0{projects.length}<br/><small>PROJECTS</small></span></div>
     <div className="catalog-toolbar"><div className="filter-list">{categories.map(c => <button key={c} onClick={() => setFilter(c)} className={filter === c ? 'active' : ''}>{translated[c]}</button>)}</div><select value={sort} onChange={e => setSort(e.target.value)} aria-label="Sort projects"><option value="newest">{t.sortNewest}</option><option value="oldest">{t.sortOldest}</option></select></div>
     <div className="catalog-grid">{filtered.map(p => <ProjectCard key={p.id} project={p}/>)}</div>
     {!filtered.length && <p className="empty-state">{t.noProjects}</p>}
-    <div className="catalog-back"><Link to="/">{t.home}<ArrowUpRight size={16}/></Link></div>
+
   </section>;
 }
