@@ -1323,3 +1323,8 @@ main.page-transition-in{animation:kuposha-page-arrive .58s cubic-bezier(.2,.7,.2
 
 .modern-villa-links { display: flex; flex-wrap: wrap; gap: 16px; margin: 40px 0; }
 .modern-villa-links a { display: inline-flex; align-items: center; gap: 10px; }
+
+/* Modern Villa: actual project screenshot in cards and detail view */
+.art-villa::before{display:none;}
+.art-villa .art-center{z-index:1;}
+.villa-screenshot{display:block;width:100%;height:100%;object-fit:cover;object-position:center top;}
