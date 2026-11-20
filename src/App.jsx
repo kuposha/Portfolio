@@ -6,31 +6,39 @@ import Projects from './pages/Projects.jsx';
 import ProjectDetail from './pages/ProjectDetail.jsx';
 import NotFound from './pages/NotFound.jsx';
 import { translations } from './i18n.js';
-
 export default function App() {
   const [lang, setLangState] = useState(() => {
-    try { return localStorage.getItem('kupowwa-lang') || 'RU'; } catch { return 'RU'; }
+    try {
+      const saved = localStorage.getItem('kupowwa-lang');
+      return translations[saved] ? saved : 'RU';
+    } catch {
+      return 'RU';
+    }
   });
   const setLang = code => {
     if (!translations[code]) return;
     setLangState(code);
-    try { localStorage.setItem('kupowwa-lang', code); } catch {}
-    document.documentElement.lang = code.toLowerCase();
+    try {
+      localStorage.setItem('kupowwa-lang', code);
+    } catch {}
   };
-  const t = translations[lang] || translations.RU;
+  const t = translations[lang];
   const location = useLocation();
   useEffect(() => {
     document.documentElement.lang = lang.toLowerCase();
   }, [lang]);
   useEffect(() => {
-    window.scrollTo({ top: 0, behavior: 'instant' });
+    window.scrollTo({
+      top: 0,
+      behavior: 'auto'
+    });
   }, [location.pathname]);
   return <Layout lang={lang} setLang={setLang} t={t}>
     <Routes>
-      <Route path="/" element={<Home t={t} lang={lang}/>}/>
-      <Route path="/projects" element={<Projects t={t}/>}/>
-      <Route path="/projects/:id" element={<ProjectDetail t={t}/>}/>
-      <Route path="*" element={<NotFound t={t}/>}/>
+      <Route path="/" element={<Home t={t} />} />
+      <Route path="/projects" element={<Projects t={t} />} />
+      <Route path="/projects/:id" element={<ProjectDetail t={t} />} />
+      <Route path="*" element={<NotFound t={t} />} />
     </Routes>
   </Layout>;
 }

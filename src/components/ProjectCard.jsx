@@ -1,21 +1,18 @@
 import { ArrowUpRight } from 'lucide-react';
+import ProjectArtwork from './ProjectArtwork.jsx';
 import { Link } from 'react-router-dom';
-
-export default function ProjectCard({ project }) {
+export default function ProjectCard({
+  project
+}) {
   return <Link to={`/projects/${project.id}`} className="project-card">
     <div className={`project-art art-${project.visual}`}>
 
       <div className="art-center">
-        {project.visual === 'villa' ? <div className="villa-shape"><span></span><i></i><b></b></div> :
-          project.visual === 'notes' ? <div className="notes-shape"><span>your thoughts,</span><em>in orbit.</em><i>✳</i></div> :
-          project.visual === 'mira' ? <div className="mira-shape"><div></div><div></div><div></div><b>M.</b></div> :
-          project.visual === 'orbital' ? <div className="orbital-shape"><i></i><b></b><span></span></div> :
-          project.visual === 'store' ? <div className="store-shape"><div></div><i>FORM<br/>FOLLOWS<br/>FEELING.</i></div> :
-          <div className="afterglow-shape"><i></i><b></b><span>AFTER<br/>GLOW</span></div>}
+        <ProjectArtwork visual={project.visual} />
       </div>
 
-      <div className="project-art-reveal"><span>{project.category} / {project.type}</span><strong>{project.title}</strong><small>VIEW PROJECT <ArrowUpRight size={14}/></small></div>
-      <span className="card-arrow"><ArrowUpRight size={20}/></span>
+      <div className="project-art-reveal"><span>{project.category} / {project.type}</span><strong>{project.title}</strong><small>VIEW PROJECT <ArrowUpRight size={14} /></small></div>
+      <span className="card-arrow"><ArrowUpRight size={20} /></span>
     </div>
     <div className="project-info">
       <div><p className="project-category">{project.category} <span>·</span> {project.type}</p><h3>{project.title}</h3></div>
