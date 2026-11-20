@@ -1320,3 +1320,6 @@ main.page-transition-in{animation:kuposha-page-arrive .58s cubic-bezier(.2,.7,.2
 @media(min-width:1001px){.site-header{padding-right:clamp(16px,2vw,32px)}}
 .projects-description .project-description-line{display:block}
 .catalog-topline .catalog-return-link{margin-left:auto}
+
+.modern-villa-links { display: flex; flex-wrap: wrap; gap: 16px; margin: 40px 0; }
+.modern-villa-links a { display: inline-flex; align-items: center; gap: 10px; }
