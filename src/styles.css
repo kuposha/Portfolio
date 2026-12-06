@@ -4036,13 +4036,6 @@ main {
   margin-top: auto;
   padding-top: 15px;
 }
-.carousel-counter {
-  margin: 20px 0 0;
-  color: #c8b8d5;
-  font: 14px/1.5 var(--mono);
-  text-align: center;
-  font-variant-numeric: tabular-nums;
-}
 .detail-section.section-pad {
   padding-top: clamp(32px, 4vw, 58px);
 }
@@ -4056,48 +4049,9 @@ main {
   .detail-top-actions {
     margin-bottom: 20px;
   }
-  .carousel-counter {
-    margin-top: 12px;
-  }
 }
 
-/* Carousel progress and experimental project */
-.carousel-footer {
-  margin: 24px auto 0;
-  max-width: 460px;
-}
-.carousel-footer .carousel-controls {
-  position: static;
-  inset: auto;
-  width: auto;
-  height: auto;
-  display: flex;
-  align-items: center;
-  justify-content: center;
-  gap: 16px;
-  pointer-events: auto;
-}
-.carousel-footer .carousel-controls button {
-  width: 40px;
-  height: 40px;
-  flex: 0 0 40px;
-}
-.carousel-footer .carousel-counter {
-  margin: 0;
-  white-space: nowrap;
-  font-size: 13px;
-}
-.carousel-progress {
-  flex: 1;
-  height: 3px;
-  background: #312839;
-}
-.carousel-progress span {
-  display: block;
-  height: 100%;
-  background: #bfa3df;
-  transition: width .3s ease;
-}
+/* Experimental project */
 .experiment-card {
   padding: 22px;
   border: 1px solid rgba(202,178,225,.24);
@@ -4127,12 +4081,6 @@ main {
   background: rgba(202,178,225,.1);
 }
 @media (max-width: 760px) {
-  .carousel-footer {
-    margin-top: 18px;
-  }
-  .carousel-footer .carousel-controls {
-    gap: 10px;
-  }
   .experiment-card {
     padding: 14px;
   }
