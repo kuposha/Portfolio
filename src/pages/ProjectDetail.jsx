@@ -46,11 +46,7 @@ export default function ProjectDetail({ t, projects }) {
         </div>
       </div>
       <div className="detail-art-wrap">
-        <div className={`project-art detail-art art-${project.visual}`}>
-          <div className="art-center">
-            <ProjectArtwork project={project} />
-          </div>
-        </div>
+        <ProjectArtwork project={project} detail />
       </div>
       <div className="detail-columns">
         <div>

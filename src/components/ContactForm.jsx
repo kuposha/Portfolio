@@ -23,14 +23,21 @@ export default function ContactForm({ t }) {
   const [form, setForm] = useState({
     name: '', email: '', message: '', projectType: null, stage: null, startTime: null
   });
-  const update = event => setChoice(event.target.name, event.target.value);
-  const setChoice = (name, value) => setForm(current => ({ ...current, [name]: value }));
+  function setChoice(name, value) {
+    setForm(current => ({ ...current, [name]: value }));
+  }
+
+  function update(event) {
+    setChoice(event.target.name, event.target.value);
+  }
 
   function submit(event) {
     event.preventDefault();
     const values = [form.name, form.email, t.projectTypes[form.projectType], t.projectStages[form.stage],
       form.message, t.startTimes[form.startTime]];
-    const details = values.map((value, index) => value ? t.messageFields[index] + ': ' + value : '').filter(Boolean);
+    const details = values
+      .map((value, index) => value ? t.messageFields[index] + ': ' + value : '')
+      .filter(Boolean);
     const text = t.messageGreeting + '\n\n' + details.join('\n');
     window.open('https://t.me/kupowwa?text=' + encodeURIComponent(text), '_blank', 'noopener,noreferrer');
   }

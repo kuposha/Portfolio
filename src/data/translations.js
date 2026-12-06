@@ -1,8 +1,6 @@
-// Тексты интерфейса для трёх языков.
 export const translations = {
   "RU": {
     "experimentsTitle": "Экспериментальные разработки",
-    "experimentsIntro": "Изучение новых технологий и подходов к разработке на практике.",
     "inDevelopment": "В разработке",
     "speakbaseAlt": "SpeakBase — главная страница учебной платформы",
     "speakbaseDescription": "Образовательная платформа для самостоятельной подготовки к TOEFL: учебный план, словарь, тренажёры и статистика.",
@@ -12,22 +10,16 @@ export const translations = {
     "navSkills": "Навыки",
     "navProjects": "Проекты",
     "navContacts": "Контакты",
-    "eyebrow": "ПОРТФОЛИО · FRONTEND",
     "heroA": "Создаю сайты",
     "heroB": "которые хочется",
     "heroC": "рассматривать",
     "heroText": "Я Марина, начинающий frontend-разработчик. Создаю сайты и веб-приложения с удобными интерфейсами.",
     "viewProjects": "Посмотреть проекты",
     "discuss": "Связаться со мной",
-    "scroll": "ЛИСТАЙТЕ ВНИЗ",
     "aboutKicker": "01 / ОБО МНЕ",
     "aboutGreeting": "Привет, я Марина!",
-    "aboutLead": "Мне нравится соединять логику кода и выразительность дизайна.",
-    "aboutRole": "Frontend-разработчик · в процессе обучения",
     "aboutText": "Учусь на направлении «Информационные системы и программирование». Развиваюсь во frontend-разработке, работаю над собственными и командными проектами. Люблю чистый дизайн и понятные интерфейсы.",
     "aboutNote": "Мне нравится превращать идеи в работающие проекты.",
-    "aboutEditorialTitle": "Не только про код.",
-    "aboutEditorialText": "Мне нравится замечать красивые детали и превращать идеи в настоящие сайты.",
     "aboutInterestsTitle": "НЕМНОГО ВНЕ КОДА",
     "aboutInterests": [
       {
@@ -49,7 +41,6 @@ export const translations = {
     ],
     "skillsKicker": "02 / НАВЫКИ И ИНСТРУМЕНТЫ",
     "skillsTitle": "С чем я работаю",
-    "skillsText": "Некоторые инструменты уже использую в проектах, другие пока изучаю. Здесь честно отмечен мой текущий уровень.",
     "skillDescriptions": [
       "Семантическая HTML-разметка, стили и структура страниц",
       "Основы JavaScript, логика и интерактивность",
@@ -77,8 +68,6 @@ export const translations = {
     "send": "Отправить сообщение",
     "formExtra": "Дополнительные детали",
     "formHint": "Откроется Telegram с уже подготовленным сообщением.",
-    "contactsKicker": "МОИ КОНТАКТЫ",
-    "contactsTitle": "Будем на связи",
     "footer": "Личное портфолио",
     "openSite": "Посмотреть сайт",
     "sourceCode": "Исходный код",
@@ -92,12 +81,7 @@ export const translations = {
     "notFound": "Страница не найдена",
     "home": "На главную",
     "status": "Статус",
-    "year": "Год",
-    "introLabel": "НЕМНОГО ОБО МНЕ",
-    "contactOverline": "БУДЕМ НА СВЯЗИ",
     "catalogTitle": "Мои проекты",
-    "catalogIntro": "Проекты, идеи и эксперименты, над которыми я работаю.",
-    "locale": "ru",
     "pageTitle": "kuposha — личное портфолио",
     "metaDescription": "Личное портфолио Марины: frontend-разработка, дизайн и учебные проекты.",
     "brandHome": "kuposha — на главную",
@@ -148,11 +132,12 @@ export const translations = {
       "Когда начать"
     ],
     "aiTag": "ИИ",
-    "filterAll": "Все"
+    "filterAll": "Все",
+    "notFoundCaption": "404 / СТРАНИЦА НЕ НАЙДЕНА",
+    "notFoundText": "Кажется, эта страница потерялась в цифровом пространстве."
   },
   "EN": {
     "experimentsTitle": "Experimental projects",
-    "experimentsIntro": "Exploring new technologies and approaches to development in practice.",
     "inDevelopment": "In development",
     "speakbaseAlt": "SpeakBase learning platform dashboard",
     "speakbaseDescription": "A self-study platform for TOEFL preparation, with a study plan, vocabulary, practice and statistics.",
@@ -162,22 +147,16 @@ export const translations = {
     "navSkills": "Skills",
     "navProjects": "Projects",
     "navContacts": "Contact",
-    "eyebrow": "PORTFOLIO · FRONTEND",
     "heroA": "I create websites",
     "heroB": "you want to",
     "heroC": "explore",
     "heroText": "I’m Marina, an aspiring frontend developer. I build websites and web apps with user-friendly interfaces.",
     "viewProjects": "View my work",
     "discuss": "Get in touch",
-    "scroll": "SCROLL TO EXPLORE",
     "aboutKicker": "01 / ABOUT ME",
     "aboutGreeting": "Hi, I’m Marina!",
-    "aboutLead": "I love bringing code logic and expressive design together.",
-    "aboutRole": "Frontend developer · learning as I go",
     "aboutText": "I study Information Systems and Programming. I develop my frontend skills through individual and team projects. I love clean design and intuitive interfaces.",
     "aboutNote": "I enjoy turning ideas into working projects.",
-    "aboutEditorialTitle": "More than code.",
-    "aboutEditorialText": "I love noticing beautiful details and turning ideas into real websites.",
     "aboutInterestsTitle": "A LITTLE BEYOND CODE",
     "aboutInterests": [
       {
@@ -199,7 +178,6 @@ export const translations = {
     ],
     "skillsKicker": "02 / SKILLS & TOOLS",
     "skillsTitle": "What I work with",
-    "skillsText": "Some of these tools are already part of my projects; others are still a work in progress. The labels show where I am right now.",
     "skillDescriptions": [
       "Semantic markup, styles and page structure",
       "JavaScript basics, logic and interactivity",
@@ -227,8 +205,6 @@ export const translations = {
     "send": "Send a message",
     "formExtra": "Additional details",
     "formHint": "Telegram will open with a message ready to send.",
-    "contactsKicker": "FIND ME HERE",
-    "contactsTitle": "Let’s keep in touch",
     "footer": "Personal portfolio",
     "openSite": "View website",
     "sourceCode": "Source code",
@@ -242,12 +218,7 @@ export const translations = {
     "notFound": "Page not found",
     "home": "Back home",
     "status": "Status",
-    "year": "Year",
-    "introLabel": "A LITTLE ABOUT ME",
-    "contactOverline": "LET’S CONNECT",
     "catalogTitle": "My projects",
-    "catalogIntro": "Projects, ideas and experiments I’ve been working on.",
-    "locale": "en",
     "pageTitle": "kuposha — personal portfolio",
     "metaDescription": "Marina’s personal portfolio: frontend development, design and student projects.",
     "brandHome": "kuposha — home",
@@ -298,11 +269,12 @@ export const translations = {
       "Start time"
     ],
     "aiTag": "AI",
-    "filterAll": "All"
+    "filterAll": "All",
+    "notFoundCaption": "404 / PAGE NOT FOUND",
+    "notFoundText": "It seems this page got lost in the digital world."
   },
   "IT": {
     "experimentsTitle": "Progetti sperimentali",
-    "experimentsIntro": "Esplorazione pratica di nuove tecnologie e approcci allo sviluppo.",
     "inDevelopment": "In sviluppo",
     "speakbaseAlt": "SpeakBase — pagina principale della piattaforma di studio",
     "speakbaseDescription": "Una piattaforma per prepararsi al TOEFL in autonomia, con piano di studio, vocabolario, esercizi e statistiche.",
@@ -312,22 +284,16 @@ export const translations = {
     "navSkills": "Competenze",
     "navProjects": "Progetti",
     "navContacts": "Contatti",
-    "eyebrow": "PORTFOLIO · FRONTEND",
     "heroA": "Creo siti web",
     "heroB": "che vale la pena",
     "heroC": "esplorare",
     "heroText": "Sono Marina, una sviluppatrice frontend agli inizi. Creo siti e applicazioni web con interfacce intuitive.",
     "viewProjects": "Scopri i progetti",
     "discuss": "Contattami",
-    "scroll": "SCORRI PER ESPLORARE",
     "aboutKicker": "01 / CHI SONO",
     "aboutGreeting": "Ciao, sono Marina!",
-    "aboutLead": "Mi piace unire la logica del codice e l’espressività del design.",
-    "aboutRole": "Frontend developer · in formazione",
     "aboutText": "Studio Sistemi Informativi e Programmazione. Mi occupo di sviluppo frontend attraverso progetti individuali e di gruppo. Amo il design essenziale e le interfacce intuitive.",
     "aboutNote": "Mi piace trasformare le idee in progetti funzionanti.",
-    "aboutEditorialTitle": "Non solo codice.",
-    "aboutEditorialText": "Mi piace cogliere i dettagli e trasformare le idee in siti web.",
     "aboutInterestsTitle": "OLTRE IL CODICE",
     "aboutInterests": [
       {
@@ -349,7 +315,6 @@ export const translations = {
     ],
     "skillsKicker": "02 / COMPETENZE E STRUMENTI",
     "skillsTitle": "Gli strumenti che uso",
-    "skillsText": "Alcuni strumenti fanno già parte dei miei progetti, altri li sto ancora imparando. Le indicazioni mostrano il mio livello attuale.",
     "skillDescriptions": [
       "HTML semantico, stili e composizione delle interfacce",
       "Basi di JavaScript, logica e interattività",
@@ -377,8 +342,6 @@ export const translations = {
     "send": "Invia un messaggio",
     "formExtra": "Dettagli aggiuntivi",
     "formHint": "Si aprirà Telegram con un messaggio già pronto da inviare.",
-    "contactsKicker": "DOVE TROVARMI",
-    "contactsTitle": "Restiamo in contatto",
     "footer": "Portfolio personale",
     "openSite": "Visita il sito",
     "sourceCode": "Codice sorgente",
@@ -392,12 +355,7 @@ export const translations = {
     "notFound": "Pagina non trovata",
     "home": "Torna alla home",
     "status": "Stato",
-    "year": "Anno",
-    "introLabel": "QUALCOSA SU DI ME",
-    "contactOverline": "RESTIAMO IN CONTATTO",
     "catalogTitle": "I miei progetti",
-    "catalogIntro": "Progetti, idee e sperimentazioni a cui sto lavorando.",
-    "locale": "it",
     "pageTitle": "kuposha — portfolio personale",
     "metaDescription": "Portfolio personale di Marina: sviluppo frontend, design e progetti di studio.",
     "brandHome": "kuposha — pagina iniziale",
@@ -448,6 +406,8 @@ export const translations = {
       "Quando iniziare"
     ],
     "aiTag": "IA",
-    "filterAll": "Tutti"
+    "filterAll": "Tutti",
+    "notFoundCaption": "404 / PAGINA NON TROVATA",
+    "notFoundText": "Sembra che questa pagina si sia persa nel mondo digitale."
   }
 };

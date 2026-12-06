@@ -1,4 +1,3 @@
-// Общие данные проектов: ссылки, изображения и русский текст.
 const projects = [
   {
     "id": "modern-villa",
@@ -166,7 +165,7 @@ const projects = [
     "links": [
       {
         "label": "viewDesign",
-        "href": "https://pixso.net/app/design/pr9b9hbGJ__Z9sIWrXt9pg?icon_type=1&page-id=0%3A1"
+        "href": "https://pixso.net/app/design/HURs8xSDPjI7jA6GeuZExA?icon_type=1&page-id=0%3A1"
       }
     ],
     "visual": "travelly",
@@ -211,7 +210,6 @@ const projects = [
   }
 ];
 
-// Переводы текстов проектов без дублирования ссылок и изображений.
 const projectTranslations = {
   "EN": {
     "portfolio": {

@@ -5,8 +5,9 @@ import Home from './pages/Home.jsx';
 import Projects from './pages/Projects.jsx';
 import ProjectDetail from './pages/ProjectDetail.jsx';
 import NotFound from './pages/NotFound.jsx';
-import { translations } from './i18n.js';
-import { getProjects } from './data.js';
+import { translations } from './data/translations.js';
+import { getProjects } from './data/projects.js';
+
 export default function App() {
   const [lang, setLangState] = useState(() => {
     try {
@@ -42,12 +43,14 @@ export default function App() {
     });
     return () => cancelAnimationFrame(frame);
   }, [location.key]);
-  return <Layout lang={lang} setLang={setLang} t={t}>
-    <Routes>
-      <Route path="/" element={<Home t={t} projects={projects} />} />
-      <Route path="/projects" element={<Projects t={t} projects={projects} />} />
-      <Route path="/projects/:id" element={<ProjectDetail t={t} projects={projects} />} />
-      <Route path="*" element={<NotFound t={t} />} />
-    </Routes>
-  </Layout>;
+  return (
+    <Layout lang={lang} setLang={setLang} t={t}>
+      <Routes>
+        <Route path="/" element={<Home t={t} projects={projects} />} />
+        <Route path="/projects" element={<Projects t={t} projects={projects} />} />
+        <Route path="/projects/:id" element={<ProjectDetail t={t} projects={projects} />} />
+        <Route path="*" element={<NotFound t={t} />} />
+      </Routes>
+    </Layout>
+  );
 }

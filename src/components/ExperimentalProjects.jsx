@@ -6,10 +6,9 @@ export default function ExperimentalProjects({ t }) {
   return (
     <section className="experimental-projects" aria-labelledby="experimental-title">
       <h2 id="experimental-title">{t.experimentsTitle}</h2>
-      <p className="experiments-intro">{t.experimentsIntro}</p>
       <article className="experiment-card">
         <div className="experiment-image">
-          <img src="/images/speakbase-screenshot.png" alt={t.speakbaseAlt} loading="lazy" />
+          <img src={import.meta.env.BASE_URL + 'images/speakbase-screenshot.png'} alt={t.speakbaseAlt} loading="lazy" />
         </div>
         <div className="experiment-info">
           <div className="experiment-heading">

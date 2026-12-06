@@ -1,15 +1,15 @@
 import { Code2, Braces, FileCode, Figma, GitBranch, Layers3, MonitorSmartphone, Database, Server } from 'lucide-react';
 
 const skills = [
-  { icon: Code2, title: 'HTML + CSS', status: 'active' },
-  { icon: Braces, title: 'JavaScript', status: 'basics' },
-  { icon: FileCode, title: 'TypeScript', status: 'learning' },
-  { icon: Layers3, title: 'React', status: 'active' },
-  { icon: MonitorSmartphone, title: 'Adaptive layout', status: 'active' },
-  { icon: GitBranch, title: 'Git & GitHub', status: 'active' },
-  { icon: Figma, title: 'Pixso / Figma', status: 'active' },
-  { icon: Database, title: 'SQL & Databases', status: 'learning' },
-  { icon: Server, title: 'Node.js', status: 'active' }
+  { icon: Code2, id: "html-css", status: 'active' },
+  { icon: Braces, id: "javascript", status: 'basics' },
+  { icon: FileCode, id: "typescript", status: 'learning' },
+  { icon: Layers3, id: "react", status: 'active' },
+  { icon: MonitorSmartphone, id: "adaptive-layout", status: 'active' },
+  { icon: GitBranch, id: "git-github", status: 'active' },
+  { icon: Figma, id: "pixso-figma", status: 'active' },
+  { icon: Database, id: "sql-databases", status: 'learning' },
+  { icon: Server, id: "node-js", status: 'active' }
 ];
 
 export default function Skills({ t }) {
@@ -21,7 +21,7 @@ export default function Skills({ t }) {
         {skills.map((skill, i) => {
           const Icon = skill.icon;
           return (
-            <article className="skill-card" key={skill.title}>
+            <article className="skill-card" key={skill.id}>
               <div className="skill-card-top"><Icon size={21} strokeWidth={1.4} /></div>
               <h3>{t.skillTitles[i]}</h3>
               <p>{t.skillDescriptions[i]}</p>

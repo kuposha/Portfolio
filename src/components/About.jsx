@@ -22,7 +22,7 @@ export default function About({ t }) {
             </svg>
           </div>
           <div className="about-photo-crop">
-            <img className="about-portrait" src="/marina-photo-new.jpg" alt={t.portraitAlt} loading="lazy" />
+            <img className="about-portrait" src={import.meta.env.BASE_URL + 'marina-photo-new.jpg'} alt={t.portraitAlt} loading="lazy" />
           </div>
           <div className="about-editorial-note"><p>{t.aboutNote}</p></div>
         </div>
