@@ -188,7 +188,7 @@ const projects = [
       "CSS",
       "Vite"
     ],
-    "details": "Сайт создан в рамках учебного задания для представления моих навыков и проектов. Включает главную страницу, каталог работ с фильтрацией по технологиям, отдельные страницы проектов и форму связи через Telegram. Интерфейс поддерживает русский, английский и итальянский языки. При разработке использовались AI-инструменты, а дизайн и функциональность дорабатывались по моим требованиям.",
+    "details": "Сайт создан в рамках учебного задания для представления моих навыков и проектов. Включает главную страницу, каталог работ с фильтрацией по технологиям, отдельные страницы проектов и форму связи через Telegram. Интерфейс поддерживает русский, английский и итальянский языки.",
     "features": [
       "Адаптивный интерфейс и компонентная структура React",
       "Маршрутизация, карусель и фильтрация проектов",
@@ -215,7 +215,7 @@ const projectTranslations = {
     "portfolio": {
       "title": "Personal portfolio",
       "description": "A responsive portfolio website with a project catalog, technology filters and three languages.",
-      "details": "This website was created for a college assignment to present my skills and projects. It includes a home page, a project catalog with technology filters, individual project pages and a contact form that opens Telegram. The interface supports Russian, English and Italian. AI tools assisted development, while the design and functionality were refined according to my requirements.",
+      "details": "This website was created for a college assignment to present my skills and projects. It includes a home page, a project catalog with technology filters, individual project pages and a contact form that opens Telegram. The interface supports Russian, English and Italian.",
       "features": [
         "Responsive interface and React component structure",
         "Routing, project carousel and filtering",
@@ -304,7 +304,7 @@ const projectTranslations = {
     "portfolio": {
       "title": "Portfolio personale",
       "description": "Sito portfolio responsive con catalogo dei progetti, filtri per tecnologia e tre lingue.",
-      "details": "Il sito è stato creato per un compito di studio per presentare le mie competenze e i miei progetti. Comprende una pagina iniziale, un catalogo con filtri per tecnologia, pagine dedicate ai progetti e un modulo di contatto tramite Telegram. L’interfaccia è disponibile in russo, inglese e italiano. Lo sviluppo è stato supportato da strumenti di IA, mentre il design e le funzionalità sono stati perfezionati secondo le mie esigenze.",
+      "details": "Il sito è stato creato per un compito di studio per presentare le mie competenze e i miei progetti. Comprende una pagina iniziale, un catalogo con filtri per tecnologia, pagine dedicate ai progetti e un modulo di contatto tramite Telegram. L’interfaccia è disponibile in russo, inglese e italiano.",
       "features": [
         "Interfaccia responsive e struttura a componenti React",
         "Routing, carosello e filtri dei progetti",
