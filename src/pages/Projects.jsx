@@ -2,31 +2,32 @@ import { useState } from 'react';
 import { ArrowUpRight } from 'lucide-react';
 import { Link } from 'react-router-dom';
 import ProjectCard from '../components/ProjectCard.jsx';
-import { projects } from '../data.js';
-const categories = ['Все', 'Frontend', 'React', 'JavaScript', 'UI/UX'];
-export default function Projects({
-  t
-}) {
-  const [filter, setFilter] = useState('Все');
-  const [sort, setSort] = useState('newest');
-  const translated = {
-    'Все': t.filterAll,
-    Frontend: 'Frontend',
-    React: 'React',
-    JavaScript: 'JavaScript',
-    'UI/UX': 'UI/UX'
-  };
-  const filtered = projects.filter(p => filter === 'Все' || p.category === filter).sort((a, b) => sort === 'newest' ? b.number.localeCompare(a.number) : a.number.localeCompare(b.number));
-  return <section className="catalog-section section-shell section-pad">
-    <div className="catalog-topline"><Link className="catalog-return-link" to={{
-        pathname: "/",
-        hash: "#projects"
-      }} state={{
-        scrollTo: "projects"
-      }}>{t.return}<ArrowUpRight size={16} /></Link></div><div className="catalog-title-row"><div><h1>{t.catalogTitle}</h1></div></div>
-    <div className="catalog-toolbar"><div className="filter-list">{categories.map(c => <button key={c} onClick={() => setFilter(c)} className={filter === c ? 'active' : ''}>{translated[c]}</button>)}</div><select value={sort} onChange={e => setSort(e.target.value)} aria-label="Sort projects"><option value="newest">{t.sortNewest}</option><option value="oldest">{t.sortOldest}</option></select></div>
-    <div className="catalog-grid">{filtered.map(p => <ProjectCard key={p.id} project={p} />)}</div>
-    {!filtered.length && <p className="empty-state">{t.noProjects}</p>}
+import ExperimentalProjects from '../components/ExperimentalProjects.jsx';
 
-  </section>;
+const categories = ['all', 'Frontend', 'React', 'JavaScript', 'UI/UX'];
+
+export default function Projects({ t, projects }) {
+  const [filter, setFilter] = useState('all');
+  const filtered = projects.filter(project => filter === 'all' || project.stacks.includes(filter));
+
+  return (
+    <section className="catalog-section section-shell section-pad">
+      <div className="catalog-title-row">
+        <h1>{t.catalogTitle}</h1>
+        <Link className="catalog-return-link" to="/#projects">{t.return}<ArrowUpRight size={16} /></Link>
+      </div>
+      <div className="filter-list">
+        {categories.map(category => (
+          <button type="button" key={category} onClick={() => setFilter(category)}
+            className={filter === category ? 'active' : ''} aria-pressed={filter === category}>
+            {category === 'all' ? t.filterAll : category}
+          </button>
+        ))}
+      </div>
+      <div className="catalog-grid">
+        {filtered.map(project => <ProjectCard key={project.id} project={project} />)}
+      </div>
+      {filter === 'all' && <ExperimentalProjects t={t} />}
+    </section>
+  );
 }

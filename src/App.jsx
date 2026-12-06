@@ -6,6 +6,7 @@ import Projects from './pages/Projects.jsx';
 import ProjectDetail from './pages/ProjectDetail.jsx';
 import NotFound from './pages/NotFound.jsx';
 import { translations } from './i18n.js';
+import { getProjects } from './data.js';
 export default function App() {
   const [lang, setLangState] = useState(() => {
     try {
@@ -23,21 +24,29 @@ export default function App() {
     } catch {}
   };
   const t = translations[lang];
+  const projects = getProjects(lang);
   const location = useLocation();
   useEffect(() => {
     document.documentElement.lang = lang.toLowerCase();
-  }, [lang]);
+    document.title = t.pageTitle;
+    document.querySelector('meta[name="description"]')?.setAttribute('content', t.metaDescription);
+  }, [lang, t]);
   useEffect(() => {
-    window.scrollTo({
-      top: 0,
-      behavior: 'auto'
+    const frame = requestAnimationFrame(() => {
+      const section = document.getElementById(location.hash.slice(1));
+      const target = section?.querySelector('.section-kicker') || section;
+      const header = document.querySelector('.site-header');
+      const offset = (header?.offsetHeight || 0) + 18;
+      const top = target ? target.getBoundingClientRect().top + window.scrollY - offset : 0;
+      window.scrollTo({ top: Math.max(0, top), behavior: 'instant' });
     });
-  }, [location.pathname]);
+    return () => cancelAnimationFrame(frame);
+  }, [location.key]);
   return <Layout lang={lang} setLang={setLang} t={t}>
     <Routes>
-      <Route path="/" element={<Home t={t} />} />
-      <Route path="/projects" element={<Projects t={t} />} />
-      <Route path="/projects/:id" element={<ProjectDetail t={t} />} />
+      <Route path="/" element={<Home t={t} projects={projects} />} />
+      <Route path="/projects" element={<Projects t={t} projects={projects} />} />
+      <Route path="/projects/:id" element={<ProjectDetail t={t} projects={projects} />} />
       <Route path="*" element={<NotFound t={t} />} />
     </Routes>
   </Layout>;
