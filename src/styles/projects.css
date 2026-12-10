@@ -1218,18 +1218,15 @@
 
   .project-carousel-wrap {
     --visible-cards: 1;
-    display: flex;
-    flex-direction: column;
     padding-inline: 0;
-    gap: 16px;
   }
 
   .project-carousel-wrap .carousel-controls {
-    position: static;
-    order: 1;
-    height: auto;
-    justify-content: flex-end;
+    position: absolute;
+    height: calc(100cqw * 9 / 16);
+    justify-content: space-between;
     gap: 10px;
+    padding-inline: 8px;
   }
 
   .project-carousel-wrap .carousel-controls button {
@@ -1353,5 +1350,27 @@
   #design .catalog-grid {
     grid-template-columns: repeat(2, minmax(0, 1fr));
     max-width: 1050px;
+  }
+}
+
+@media (max-width: 760px) {
+  .projects-section .section-heading-row {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 16px;
+    margin-bottom: 24px;
+  }
+  .projects-section .section-heading-row > div {
+    width: 100%;
+  }
+  .projects-section .section-heading-row h2 {
+    margin-bottom: 0;
+    text-wrap: initial;
+  }
+  .projects-section .all-projects-button {
+    align-self: flex-start;
+  }
+  .project-carousel-wrap .carousel-controls button:disabled {
+    opacity: .55;
   }
 }
