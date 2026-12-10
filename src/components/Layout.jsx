@@ -51,9 +51,6 @@ export default function Layout({ lang, setLang, t, children }) {
         <span>{t.footer}</span>
         <span className="footer-year">2026</span>
       </footer>
-      <Link className="mobile-sticky" to="/#contacts" onClick={closeMenu}>
-        {t.discuss}<ArrowUpRight size={16} />
-      </Link>
     </>
   );
 }

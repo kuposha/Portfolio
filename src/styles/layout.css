@@ -100,10 +100,6 @@
   font: 11px var(--mono);
 }
 
-.mobile-sticky {
-  display: none;
-}
-
 @media (max-width: 1100px) {
   .site-header {
     padding-inline: 28px;
@@ -172,23 +168,6 @@
 
   .footer-year {
     margin-left: auto;
-  }
-
-  .mobile-sticky {
-    position: fixed;
-    z-index: 20;
-    bottom: 12px;
-    left: 12px;
-    right: 12px;
-    display: flex;
-    align-items: center;
-    justify-content: space-between;
-    padding: 15px 18px;
-    background: var(--purple);
-    color: #170f20;
-    font-size: 13px;
-    font-weight: 600;
-    box-shadow: 0 6px 30px #0008;
   }
 }
 

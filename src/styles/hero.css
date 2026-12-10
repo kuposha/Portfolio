@@ -327,7 +327,7 @@
 
   .hero-photo-image {
     object-position: 54% 36%;
-    opacity: .72;
+    filter: grayscale(1) contrast(1.08) brightness(.60);
     display: block;
     width: 100% !important;
     max-width: none;
@@ -352,7 +352,7 @@
 
 @media (max-width: 700px) {
   .hero-photo::before {
-    background: linear-gradient(90deg, rgba(5,6,8,.93), rgba(5,6,8,.60) 78%),
+    background: linear-gradient(90deg, rgba(5,6,8,.95), rgba(5,6,8,.76) 78%),
       linear-gradient(0deg, #050608 0%, rgba(5,6,8,.72) 9%, rgba(5,6,8,.18) 26%, rgba(8,9,11,.28) 72%, #08090b 100%);
   }
 }

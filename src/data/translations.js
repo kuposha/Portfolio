@@ -1,5 +1,7 @@
 export const translations = {
   "RU": {
+    "developmentTitle": "Веб-разработка",
+    "designTitle": "Дизайн интерфейсов",
     "experimentsTitle": "Экспериментальные разработки",
     "inDevelopment": "В разработке",
     "speakbaseAlt": "SpeakBase — главная страница учебной платформы",
@@ -137,6 +139,8 @@ export const translations = {
     "notFoundText": "Кажется, эта страница потерялась в цифровом пространстве."
   },
   "EN": {
+    "developmentTitle": "Web development",
+    "designTitle": "Interface design",
     "experimentsTitle": "Experimental projects",
     "inDevelopment": "In development",
     "speakbaseAlt": "SpeakBase learning platform dashboard",
@@ -274,6 +278,8 @@ export const translations = {
     "notFoundText": "It seems this page got lost in the digital world."
   },
   "IT": {
+    "developmentTitle": "Sviluppo web",
+    "designTitle": "Design delle interfacce",
     "experimentsTitle": "Progetti sperimentali",
     "inDevelopment": "In sviluppo",
     "speakbaseAlt": "SpeakBase — pagina principale della piattaforma di studio",

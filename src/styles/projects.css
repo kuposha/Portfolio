@@ -1311,3 +1311,47 @@
     padding: 14px;
   }
 }
+
+.catalog-group h2 {
+  font-size: clamp(24px, 2.8vw, 32px);
+  font-weight: 500;
+  letter-spacing: -.04em;
+  margin: 0 0 24px;
+}
+
+.catalog-group + .catalog-group {
+  border-top: 1px solid var(--line);
+  margin-top: 68px;
+  padding-top: 36px;
+}
+
+@media (max-width: 760px) {
+  .catalog-group + .catalog-group {
+    margin-top: 44px;
+    padding-top: 26px;
+  }
+  .catalog-group h2 {
+    margin-bottom: 20px;
+  }
+  .project-carousel-track {
+    align-items: flex-start;
+  }
+  .project-carousel .project-card {
+    height: auto;
+  }
+  .project-carousel .project-description {
+    min-height: 0;
+    margin-bottom: 8px;
+  }
+  .project-carousel .project-card .tag-row {
+    margin-top: 0;
+    padding-top: 8px;
+  }
+}
+
+@media (min-width: 1101px) {
+  #design .catalog-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    max-width: 1050px;
+  }
+}

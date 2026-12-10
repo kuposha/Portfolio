@@ -10,7 +10,7 @@ export default function Home({ t, projects }) {
       <Hero t={t} />
       <About t={t} />
       <Skills t={t} />
-      <ProjectsPreview t={t} projects={projects} />
+      <ProjectsPreview t={t} projects={projects.filter(project => !project.stacks.includes('UI/UX'))} />
       <Contacts t={t} />
     </>
   );
